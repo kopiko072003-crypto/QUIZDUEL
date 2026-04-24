@@ -1,0 +1,1 @@
+i have troubles again on starting the app can you look for potential problems , bugs , error, or anything that stops the app from running stable state. and fix it all
